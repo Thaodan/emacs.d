@@ -4882,6 +4882,9 @@ Smart region guesses what you want to select by one command:
            forge-alist)
      (push '("gitlab.freedesktop.org" "gitlab.freedesktop.org/api/v4"
              "gitlab.freedesktop.org" forge-gitlab-repository)
+           forge-alist)
+     (push '("src.opensuse.org" "src.opensuse.org/api/v1"
+             "src.opensuse.org" forge-gitea-repository)
            forge-alist))
       #+end_src
 
